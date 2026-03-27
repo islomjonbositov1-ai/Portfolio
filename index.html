@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurelix</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div id="loader">
+      <div class="spinner"></div>
+    </div>
+
+    <header class="navbar">
+      <h2 id="logo">Islomjon</h2>
+      <!-- Burger u-n berkitilgan cheackbox -->
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="burger">☰</label>
+      <nav class="nav-links">
+        <a href="#about">Haqimda</a>
+        <a href="#skills">Mahoratlar</a>
+        <a href="#projects">Proyektlarim</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+
+      <a id="link" href=""><button class="btn primary">Meni ishga oling</button></a>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Salom, Men Islomjon</h1>
+
+        <div id="container">
+          Xush kelibsiz
+          <div id="flip">
+            <div><div>raqamli</div></div>
+            <div><div>mening</div></div>
+            <div><div>dunyoyimga</div></div>
+          </div>
+          tayyormisiz?
+        </div>
+
+        <p class="hero-desc">
+          Men Frontend dasturchilikni o'rganaman va zamonaviy websitelar
+          tayyorlayman.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="btn primary">Mening proyektlarim</button>
+          <button class="btn secondary">CV yuklab olish</button>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="about" class="section">
+      <h2>Men haqimda</h2>
+      <p>Men Talabaman va web dasturlashni o'rganmoqdaman</p>
+    </section>
+
+    <section id="skills" class="section skills">
+      <h2>Mahoratlar</h2>
+
+      <div class="skills-box">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">Github</div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <h2>Loyihalar</h2>
+
+      <div class="projects-box">
+        <div class="project-card">
+          <h3>Portfolio website</h3>
+          <p>Ajoyib Websitelar</p>
+        </div>
+
+        <div class="project-card special">
+          <h3>CSS Animations</h3>
+          <p>Loader + animated text flipping effect</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Landing Page</h3>
+          <p>Responsive websitelar</p>
+        </div>
+      </div>
+    </section>
+
+    <p class="footer">Islomjon</p>
+  </body>
+</html>
